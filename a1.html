@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color: chartreuse;
+            font-size: 30px;
+        }
+        body{
+            background-color: blueviolet;
+        }
+        button{
+            background-color: aqua;
+            font-size: 20px;
+
+        }
+    </style>
+</head>
+<body>
+    <h1> JS array sort and reverse</h1>
+  <button onclick="ascending()">Ascending order</button> 
+    <button onclick="descending()">Descending order</button>
+    <p id="result"></p>
+    <script>
+    var points = [1, 89, 67, 35, 9, 690, 57, 2, 5, 10, 69, 100, 1203, 2967];
+     document.getElementById("result").innerHTML = points;
+
+     function ascending() {
+        points.sort(function(a, b) {
+return a - b;
+
+});
+     document.getElementById("result").innerHTML = points;
+     }
+
+     function descending() {
+    points.sort(function(a, b) {
+return b - a;
+
+});
+     document.getElementById("result").innerHTML = points;
+     }
+    </script>
+</body>
+</html>
